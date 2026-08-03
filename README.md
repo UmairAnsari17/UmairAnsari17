@@ -1,6 +1,6 @@
 # About Me: 
 
-👋 𝗛𝗶 𝘁𝗵𝗲𝗿𝗲, 𝗜’𝗺 𝗨𝗺𝗮𝗶𝗿 𝗔𝗻𝘀𝗮𝗿𝗶<br>- 👀 Software Developer and Data Engineer from India!<br>Explore more about me:  [![PORTFOLIO](https://img.shields.io/badge/PORTFOLIO-D14836?logo=portfolio&logoColor=white)](https://umairansari.vercel.app) <br>- 🛜 Let's Connect...<br><br>
+👋 𝗛𝗶 𝘁𝗵𝗲𝗿𝗲, 𝗜’𝗺 𝗨𝗺𝗮𝗶𝗿 𝗔𝗻𝘀𝗮𝗿𝗶<br>- 👀 Software Developer and Data Engineer from India!<br><br>- Explore more about me:  [![PORTFOLIO](https://img.shields.io/badge/PORTFOLIO-D14836?logo=portfolio&logoColor=white)](https://umairansari.vercel.app) <br><br>- 🛜 Let's Connect!<br><br>
 
 
 ## 🌐 Socials:
