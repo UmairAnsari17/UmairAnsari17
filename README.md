@@ -33,5 +33,3 @@
 ### ✍🏼 Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=gruvbox)
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=UmairAnsari17&limit=5&theme=noctis_minimus&combine_all_yearly_contributions=true)
